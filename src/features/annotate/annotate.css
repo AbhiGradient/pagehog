@@ -1,0 +1,87 @@
+.view.annotate {
+  grid-template-rows: auto auto auto minmax(0, 1fr);
+  gap: var(--space-2);
+}
+
+.annotate .page-stack {
+  margin-top: 0;
+}
+
+.layer-note {
+  margin: 0;
+  color: var(--text-3);
+  font-size: 12px;
+}
+
+.annot-layer {
+  position: absolute;
+  inset: 0;
+}
+
+.annot-layer svg {
+  display: block;
+  touch-action: none;
+  user-select: none;
+}
+
+.annot-layer[data-tool='select'] svg {
+  cursor: default;
+}
+
+.annot-layer[data-tool='eraser'] svg {
+  cursor: cell;
+}
+
+.annot-layer:not([data-tool='select']):not([data-tool='eraser']) svg {
+  cursor: crosshair;
+}
+
+.annot-layer[data-tool='text'] svg {
+  cursor: text;
+}
+
+.sel-halo {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 4;
+}
+
+.sel-dash {
+  fill: none;
+  stroke: #000;
+  stroke-width: 1.5;
+  stroke-dasharray: 5 4;
+}
+
+.text-editor {
+  position: absolute;
+  min-width: 120px;
+  padding: 0 2px;
+  border: 1px dashed #000;
+  outline: 1px dashed #fff;
+  background: rgba(255, 255, 255, 0.5);
+  font-family: Helvetica, Arial, sans-serif;
+  line-height: 1.2;
+  resize: both;
+}
+
+.swatch {
+  width: 26px;
+  height: 26px;
+  border: 2px solid var(--border-2);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.swatch[data-ink='black'] {
+  background: #000;
+}
+
+.swatch[data-ink='white'] {
+  background: #fff;
+}
+
+.swatch[aria-pressed='true'] {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}

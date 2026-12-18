@@ -1,0 +1,400 @@
+{
+ "annotated.pdf": {
+  "annotations_on_page0": 3,
+  "file": "annotated.pdf",
+  "page_count": 2,
+  "pages": [
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   },
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   }
+  ],
+  "status": "ok"
+ },
+ "bad_startxref.pdf": {
+  "file": "bad_startxref.pdf",
+  "page_count": 0,
+  "reason": "bad_startxref",
+  "status": "malformed_or_repaired"
+ },
+ "embedded_font.pdf": {
+  "file": "embedded_font.pdf",
+  "fonts_embedded": true,
+  "page_count": 1,
+  "pages": [
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   }
+  ],
+  "status": "ok"
+ },
+ "encrypted_aes128.pdf": {
+  "file": "encrypted_aes128.pdf",
+  "page_count": 2,
+  "pages": [
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   },
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   }
+  ],
+  "password": "secret",
+  "status": "needs_password"
+ },
+ "encrypted_aes256.pdf": {
+  "file": "encrypted_aes256.pdf",
+  "page_count": 2,
+  "pages": [
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   },
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   }
+  ],
+  "password": "secret",
+  "status": "needs_password"
+ },
+ "encrypted_rc4_128.pdf": {
+  "file": "encrypted_rc4_128.pdf",
+  "page_count": 2,
+  "pages": [
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   },
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   }
+  ],
+  "password": "secret",
+  "status": "needs_password"
+ },
+ "header_only.pdf": {
+  "file": "header_only.pdf",
+  "page_count": 0,
+  "reason": "header_only",
+  "status": "malformed"
+ },
+ "inherited_mediabox.pdf": {
+  "file": "inherited_mediabox.pdf",
+  "page_count": 2,
+  "pages": [
+   {
+    "height": 700.0,
+    "rotation": 0,
+    "width": 500.0
+   },
+   {
+    "height": 700.0,
+    "rotation": 0,
+    "width": 500.0
+   }
+  ],
+  "status": "ok"
+ },
+ "inherited_rotation.pdf": {
+  "file": "inherited_rotation.pdf",
+  "page_count": 2,
+  "pages": [
+   {
+    "height": 595.2755905511812,
+    "rotation": 90,
+    "width": 841.8897637795277
+   },
+   {
+    "height": 595.2755905511812,
+    "rotation": 90,
+    "width": 841.8897637795277
+   }
+  ],
+  "status": "ok"
+ },
+ "junk_before_header.pdf": {
+  "file": "junk_before_header.pdf",
+  "page_count": 3,
+  "pages": [
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   },
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   },
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   }
+  ],
+  "reason": "junk_prefix",
+  "status": "ok"
+ },
+ "large_2000_pages.pdf": {
+  "file": "large_2000_pages.pdf",
+  "large": true,
+  "page_count": 2000,
+  "pages": [],
+  "status": "ok",
+  "uniform_page": {
+   "height": 841.8897637795277,
+   "rotation": 0,
+   "width": 595.2755905511812
+  }
+ },
+ "linearized.pdf": {
+  "file": "linearized.pdf",
+  "linearized": true,
+  "page_count": 5,
+  "pages": [
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   },
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   },
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   },
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   },
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   }
+  ],
+  "status": "ok"
+ },
+ "mixed_sizes.pdf": {
+  "file": "mixed_sizes.pdf",
+  "page_count": 7,
+  "pages": [
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   },
+   {
+    "height": 1190.5511811023623,
+    "rotation": 0,
+    "width": 841.8897637795277
+   },
+   {
+    "height": 792.0,
+    "rotation": 0,
+    "width": 612.0
+   },
+   {
+    "height": 1008.0,
+    "rotation": 0,
+    "width": 612.0
+   },
+   {
+    "height": 100.0,
+    "rotation": 0,
+    "width": 100.0
+   },
+   {
+    "height": 200.0,
+    "rotation": 0,
+    "width": 3000.0
+   },
+   {
+    "height": 3000.0,
+    "rotation": 0,
+    "width": 200.0
+   }
+  ],
+  "status": "ok"
+ },
+ "not_a_pdf.pdf": {
+  "file": "not_a_pdf.pdf",
+  "page_count": 0,
+  "reason": "not_pdf",
+  "status": "malformed"
+ },
+ "object_streams.pdf": {
+  "file": "object_streams.pdf",
+  "object_streams": true,
+  "page_count": 5,
+  "pages": [
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   },
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   },
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   },
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   },
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   }
+  ],
+  "status": "ok"
+ },
+ "owner_restricted.pdf": {
+  "file": "owner_restricted.pdf",
+  "page_count": 2,
+  "pages": [
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   },
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   }
+  ],
+  "status": "ok_restricted"
+ },
+ "plain_a4_3pages.pdf": {
+  "file": "plain_a4_3pages.pdf",
+  "page_count": 3,
+  "pages": [
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   },
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   },
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   }
+  ],
+  "status": "ok"
+ },
+ "reversed_mediabox.pdf": {
+  "file": "reversed_mediabox.pdf",
+  "page_count": 1,
+  "pages": [
+   {
+    "height": 600.0,
+    "rotation": 0,
+    "width": 500.0
+   }
+  ],
+  "status": "ok"
+ },
+ "rotated_pages.pdf": {
+  "file": "rotated_pages.pdf",
+  "page_count": 4,
+  "pages": [
+   {
+    "height": 841.8897637795277,
+    "rotation": 0,
+    "width": 595.2755905511812
+   },
+   {
+    "height": 595.2755905511812,
+    "rotation": 90,
+    "width": 841.8897637795277
+   },
+   {
+    "height": 841.8897637795277,
+    "rotation": 180,
+    "width": 595.2755905511812
+   },
+   {
+    "height": 595.2755905511812,
+    "rotation": 270,
+    "width": 841.8897637795277
+   }
+  ],
+  "status": "ok"
+ },
+ "truncated.pdf": {
+  "file": "truncated.pdf",
+  "page_count": 0,
+  "reason": "truncated",
+  "status": "malformed_or_repaired"
+ },
+ "unusual_boxes.pdf": {
+  "file": "unusual_boxes.pdf",
+  "page_count": 3,
+  "pages": [
+   {
+    "height": 500.0,
+    "rotation": 0,
+    "width": 400.0
+   },
+   {
+    "height": 300.0,
+    "rotation": 0,
+    "width": 200.0
+   },
+   {
+    "height": 14400.0,
+    "rotation": 0,
+    "width": 14400.0
+   }
+  ],
+  "status": "ok"
+ },
+ "zero_byte.pdf": {
+  "file": "zero_byte.pdf",
+  "page_count": 0,
+  "reason": "empty",
+  "status": "malformed"
+ },
+ "zero_pages.pdf": {
+  "file": "zero_pages.pdf",
+  "page_count": 0,
+  "pages": [],
+  "status": "zero_pages"
+ }
+}

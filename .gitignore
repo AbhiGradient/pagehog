@@ -1,0 +1,7 @@
+node_modules/
+dist/
+target/
+*.log
+__pycache__/
+.vitest-cache/
+src-tauri/gen/

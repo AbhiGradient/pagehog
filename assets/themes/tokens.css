@@ -1,0 +1,82 @@
+:root,
+:root[data-theme='dark'] {
+  --base: #000000;
+  --ink: #ffffff;
+  --text-1: rgba(255, 255, 255, 0.96);
+  --text-2: rgba(255, 255, 255, 0.64);
+  --text-3: rgba(255, 255, 255, 0.4);
+  --glass-1: rgba(255, 255, 255, 0.05);
+  --glass-2: rgba(255, 255, 255, 0.09);
+  --glass-3: rgba(255, 255, 255, 0.14);
+  --border-1: rgba(255, 255, 255, 0.1);
+  --border-2: rgba(255, 255, 255, 0.2);
+  --edge: rgba(255, 255, 255, 0.12);
+  --sheen: linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0));
+  --shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+  --shadow-small: 0 8px 24px rgba(0, 0, 0, 0.5);
+  --scrim: rgba(0, 0, 0, 0.62);
+  --halo: rgba(255, 255, 255, 0.1);
+  --blur: blur(28px);
+  color-scheme: dark;
+}
+
+:root[data-theme='light'] {
+  --base: #ffffff;
+  --ink: #000000;
+  --text-1: rgba(0, 0, 0, 0.94);
+  --text-2: rgba(0, 0, 0, 0.62);
+  --text-3: rgba(0, 0, 0, 0.46);
+  --glass-1: rgba(0, 0, 0, 0.035);
+  --glass-2: rgba(0, 0, 0, 0.06);
+  --glass-3: rgba(0, 0, 0, 0.1);
+  --border-1: rgba(0, 0, 0, 0.09);
+  --border-2: rgba(0, 0, 0, 0.18);
+  --edge: rgba(255, 255, 255, 0.9);
+  --sheen: linear-gradient(180deg, rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0));
+  --shadow: 0 24px 60px rgba(0, 0, 0, 0.18);
+  --shadow-small: 0 8px 24px rgba(0, 0, 0, 0.14);
+  --scrim: rgba(255, 255, 255, 0.66);
+  --halo: rgba(0, 0, 0, 0.08);
+  --blur: blur(28px);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) {
+    --base: #ffffff;
+    --ink: #000000;
+    --text-1: rgba(0, 0, 0, 0.94);
+    --text-2: rgba(0, 0, 0, 0.62);
+    --text-3: rgba(0, 0, 0, 0.46);
+    --glass-1: rgba(0, 0, 0, 0.035);
+    --glass-2: rgba(0, 0, 0, 0.06);
+    --glass-3: rgba(0, 0, 0, 0.1);
+    --border-1: rgba(0, 0, 0, 0.09);
+    --border-2: rgba(0, 0, 0, 0.18);
+    --edge: rgba(255, 255, 255, 0.9);
+    --sheen: linear-gradient(180deg, rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0));
+    --shadow: 0 24px 60px rgba(0, 0, 0, 0.18);
+    --shadow-small: 0 8px 24px rgba(0, 0, 0, 0.14);
+    --scrim: rgba(255, 255, 255, 0.66);
+    --halo: rgba(0, 0, 0, 0.08);
+    color-scheme: light;
+  }
+}
+
+:root {
+  --radius-s: 8px;
+  --radius-m: 12px;
+  --radius-l: 18px;
+  --radius-xl: 26px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --dur-fast: 120ms;
+  --dur-panel: 220ms;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --font: 'Geist', 'Segoe UI Variable', 'Segoe UI', sans-serif;
+}

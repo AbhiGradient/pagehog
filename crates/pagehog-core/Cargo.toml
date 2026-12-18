@@ -1,0 +1,26 @@
+[package]
+name = "pagehog-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+lopdf = { version = "0.47", default-features = false, features = ["rayon"] }
+rusqlite = { version = "0.41", features = ["bundled"] }
+tokio = { version = "1", features = ["rt-multi-thread", "sync"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["fmt", "env-filter"] }
+tracing-appender = "0.2"
+uuid = { version = "1", features = ["v4", "serde"] }
+tempfile = "3"
+same-file = "1"
+dirs = "7"
+pdfium-render = { version = "0.9.7", default-features = false, features = ["pdfium_8125", "thread_safe"] }
+png = "0.18"
+
+[dev-dependencies]
+sha2 = "0.11"

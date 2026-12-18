@@ -1,0 +1,6 @@
+{
+  "identifier": "default",
+  "description": "Permissions for the main Pagehog window. Only the native open and save dialogs are added to the core defaults. No network, shell, filesystem or updater access is granted.",
+  "windows": ["main"],
+  "permissions": ["core:default", "dialog:allow-open", "dialog:allow-save"]
+}

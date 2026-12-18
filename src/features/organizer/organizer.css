@@ -1,0 +1,136 @@
+.view.organizer {
+  grid-template-rows: auto auto minmax(0, 1fr);
+  gap: var(--space-2);
+}
+
+.toolbar-spacer {
+  flex: 1;
+}
+
+.toolbar-note {
+  color: var(--text-2);
+  font-size: 13px;
+}
+
+.size-control {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--text-2);
+  font-size: 13px;
+}
+
+.size-control input {
+  width: 110px;
+  accent-color: var(--ink);
+}
+
+.job-status {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+}
+
+.job-text {
+  display: grid;
+  flex: 1;
+  gap: var(--space-2);
+  font-size: 13px;
+}
+
+.job-path {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  color: var(--text-2);
+  font-size: 13px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.org-grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: var(--space-3);
+  min-height: 0;
+  padding: var(--space-4);
+  overflow: auto;
+  border: 1px solid var(--border-1);
+  border-radius: var(--radius-l);
+  background: var(--glass-1);
+  user-select: none;
+}
+
+.org-card {
+  position: relative;
+  display: grid;
+  gap: var(--space-1);
+  padding: 8px 12px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-m);
+  cursor: grab;
+  touch-action: none;
+  transition:
+    background var(--dur-fast) var(--ease),
+    border-color var(--dur-fast) var(--ease);
+}
+
+.org-card:hover {
+  background: var(--glass-2);
+}
+
+.org-card-selected,
+.org-card-selected:hover {
+  border-color: var(--ink);
+  background: var(--glass-3);
+}
+
+.org-card-dragging {
+  opacity: 0.4;
+}
+
+.org-card[data-marker='before']::before,
+.org-card[data-marker='after']::after {
+  position: absolute;
+  top: 4px;
+  bottom: 4px;
+  width: 3px;
+  border-radius: 2px;
+  background: var(--ink);
+  content: '';
+}
+
+.org-card[data-marker='before']::before {
+  left: -8px;
+}
+
+.org-card[data-marker='after']::after {
+  right: -8px;
+}
+
+.org-thumb {
+  display: grid;
+  place-items: center;
+}
+
+.org-thumb-page {
+  background: var(--glass-3);
+  box-shadow: var(--shadow-small);
+}
+
+.org-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: #fff;
+  pointer-events: none;
+}
+
+.org-number {
+  color: var(--text-2);
+  font-size: 12px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}

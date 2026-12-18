@@ -1,0 +1,43 @@
+[graph]
+targets = ["x86_64-pc-windows-msvc"]
+exclude-dev = true
+
+[licenses]
+confidence-threshold = 0.9
+private = { ignore = true }
+allow = [
+    "MIT",
+    "Apache-2.0",
+    "BSD-3-Clause",
+    "Zlib",
+    "Unicode-3.0",
+    "MPL-2.0",
+    "CC0-1.0",
+    "Unlicense",
+    "0BSD",
+    "ISC",
+]
+
+[bans]
+multiple-versions = "allow"
+deny = [
+    { crate = "reqwest" },
+    { crate = "hyper" },
+    { crate = "hyper-util" },
+    { crate = "ureq" },
+    { crate = "isahc" },
+    { crate = "curl" },
+    { crate = "surf" },
+    { crate = "attohttpc" },
+    { crate = "tungstenite" },
+    { crate = "tokio-tungstenite" },
+    { crate = "tauri-plugin-http" },
+    { crate = "tauri-plugin-updater" },
+    { crate = "tauri-plugin-shell" },
+    { crate = "tauri-plugin-opener" },
+]
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+allow-registry = ["https://github.com/rust-lang/crates.io-index"]
